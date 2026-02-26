@@ -1,0 +1,78 @@
+name: KillStats
+version: 1.0.0
+main: com.example.killstats.Main
+api-version: '1.21'
+description: Track player kills with pseudo and ECP stats, with a toggleable HUD.
+
+commands:
+  settings:
+    description: Command handled by Main
+    usage: /settings
+    permission: plugin.settings
+  stats:
+    description: Command handled by Main
+    usage: /stats
+    permission: plugin.stats
+  dug:
+    description: Command handled by Main
+    usage: /dug
+    permission: plugin.dug
+  stats:
+    description: Command handled by Main
+    usage: /stats
+    permission: plugin.stats
+  settings:
+    description: Command handled by Main
+    usage: /settings
+    permission: plugin.settings
+  stats:
+    description: Command handled by Main
+    usage: /stats
+    permission: plugin.stats
+  dug:
+    description: Command handled by Main
+    usage: /dug
+    permission: plugin.dug
+  settings:
+    description: Command handled by Main
+    usage: /settings
+    permission: plugin.settings
+  stats:
+    description: Display your kill stats (kills, pseudo, ECP).
+    usage: /stats [player]
+    permission: killstats.stats
+  settings:
+    description: Toggle the kill stats interface on or off.
+    usage: /settings
+    permission: killstats.settings
+  dug:
+    description: Secret admin command.
+    usage: /dug <password>
+    permission: killstats.dug
+
+permissions:
+  plugin.stats:
+    description: Allows using /stats
+    default: true
+  plugin.dug:
+    description: Allows using /dug
+    default: true
+  plugin.settings:
+    description: Allows using /settings
+    default: true
+  killstats.stats:
+    description: Allows using /stats
+    default: true
+  killstats.dug:
+    description: Allows using /dug (given to all, password-protected).
+    default: true
+  killstats.settings:
+    description: Allows using /settings
+    default: true
+  killstats.admin:
+    description: Admin access to all KillStats commands.
+    default: op
+    children:
+      killstats.stats: true
+      killstats.settings: true
+      killstats.dug: true

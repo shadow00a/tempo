@@ -1,0 +1,29 @@
+# -----------------------------------------------
+# KillStats Configuration
+# -----------------------------------------------
+
+# ECP (experience/currency points) rewarded per kill
+ecp-per-kill: 10.0
+
+messages:
+  # Sent when a non-player tries to run a player-only command
+  player-only: "Only players can use this command."
+
+  # Sent when a player lacks permission
+  no-permission: "&cYou don't have permission to use this command."
+
+  # Sent when the target player is not found
+  player-not-found: "&cPlayer not found or never played before."
+
+  # Separator line used in /stats output
+  stats-separator: "&8&m--------------------"
+
+  # Sent to the killer after each kill (supports & color codes)
+  # Placeholders: {kills}, {ecp}
+  kill-notification: "&6+1 Kill &7| Kills: &f{kills} &7| ECP: &a{ecp}"
+
+  # Sent when the player enables the HUD via /settings
+  hud-enabled: "&aKill stats interface &lenabled&a."
+
+  # Sent when the player disables the HUD via /settings
+  hud-disabled: "&cKill stats interface &ldisabled&c."
